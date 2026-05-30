@@ -1,0 +1,22 @@
+student_id,name,department,study_hours,attendance_percent,assignment_score,final_score
+S001,Aarav,Computer Science,8,92,84,88
+S002,Diya,Data Science,6,85,78,81
+S003,Rohan,Computer Science,4,68,65,67
+S004,Meera,Information Technology,7,90,82,86
+S005,Aditya,Data Science,3,61,58,60
+S006,Kavya,Computer Science,9,96,90,93
+S007,Vikram,Information Technology,5,74,70,72
+S008,Ananya,Data Science,7,88,85,87
+S009,Arjun,Computer Science,2,55,50,52
+S010,Isha,Information Technology,6,80,76,78
+S011,Nikhil,Data Science,8,91,88,90
+S012,Priya,Computer Science,5,73,68,70
+S013,Dev,Information Technology,4,69,64,66
+S014,Sneha,Data Science,9,95,92,94
+S015,Kiran,Computer Science,6,82,79,80
+S016,Neha,Information Technology,7,86,81,84
+S017,Raj,Data Science,3,63,59,61
+S018,Asha,Computer Science,8,89,86,88
+S019,Manav,Information Technology,5,77,72,75
+S020,Tara,Data Science,6,84,80,83
+

@@ -1,0 +1,7 @@
+﻿image_id,width,height,mean_intensity,noise_level,edge_count
+I001,640,480,142,Low,820
+I002,800,600,118,Medium,1040
+I003,1024,768,165,Low,1360
+I004,640,480,97,High,1740
+I005,1280,720,153,Medium,1590
+

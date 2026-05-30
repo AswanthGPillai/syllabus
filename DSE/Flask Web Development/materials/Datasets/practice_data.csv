@@ -1,0 +1,7 @@
+﻿feedback_id,student_name,course,rating,comment_type,status
+F001,Aarav,Flask,5,Positive,Reviewed
+F002,Diya,Python,4,Suggestion,Pending
+F003,Rohan,Flask,3,Issue,Pending
+F004,Meera,Web,5,Positive,Reviewed
+F005,Aditya,Python,4,Suggestion,Reviewed
+

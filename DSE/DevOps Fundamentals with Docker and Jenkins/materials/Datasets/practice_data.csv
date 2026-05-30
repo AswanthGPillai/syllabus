@@ -1,0 +1,7 @@
+﻿build_id,service_name,commit_count,test_status,build_minutes,deployment_status
+D001,frontend,5,Passed,4,Deployed
+D002,api,3,Passed,6,Deployed
+D003,worker,2,Failed,5,Blocked
+D004,database,1,Passed,3,Pending
+D005,gateway,4,Passed,7,Deployed
+

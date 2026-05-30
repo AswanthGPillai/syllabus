@@ -1,0 +1,7 @@
+﻿finding_id,vulnerability,severity,affected_area,recommendation,status
+W001,Weak password policy,Medium,Login,Add strong policy,Open
+W002,Missing security header,Low,HTTP response,Add headers,Open
+W003,Verbose error message,Medium,Forms,Hide details,Fixed
+W004,Insecure direct object reference,High,Profile,Add authorization check,Open
+W005,No rate limit,Medium,Login,Add rate limit,Open
+

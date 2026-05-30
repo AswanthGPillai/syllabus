@@ -1,0 +1,10 @@
+﻿pipeline {
+  agent any
+  stages {
+    stage('Install') { steps { echo 'Install dependencies' } }
+    stage('Test') { steps { echo 'Run tests' } }
+    stage('Build Image') { steps { echo 'Build Docker image' } }
+    stage('Deploy') { steps { echo 'Deploy application' } }
+  }
+}
+

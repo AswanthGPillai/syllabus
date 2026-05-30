@@ -1,0 +1,7 @@
+﻿student_id,department,study_hours,attendance_percent,assignment_score,final_score
+S001,CS,8,92,84,88
+S002,DS,6,85,78,81
+S003,CS,4,68,65,67
+S004,IT,7,90,82,86
+S005,DS,3,61,58,60
+

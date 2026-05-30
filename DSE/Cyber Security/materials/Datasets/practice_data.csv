@@ -1,0 +1,7 @@
+﻿asset_id,asset_name,risk_level,threat,control,owner
+A001,Student Portal,High,Weak password,MFA,Admin
+A002,WiFi Router,Medium,Default config,Hardening,IT
+A003,Laptop,Medium,Malware,Antivirus,User
+A004,Database,High,Data leak,Access control,DBA
+A005,Email,High,Phishing,Awareness,HR
+

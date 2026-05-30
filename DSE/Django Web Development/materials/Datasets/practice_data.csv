@@ -1,0 +1,7 @@
+﻿student_id,name,course,status,fees_paid,attendance_percent
+S001,Aarav,Python,Active,Yes,92
+S002,Diya,Django,Active,No,85
+S003,Rohan,React,Inactive,Yes,70
+S004,Meera,Django,Active,Yes,88
+S005,Aditya,Python,Active,No,76
+

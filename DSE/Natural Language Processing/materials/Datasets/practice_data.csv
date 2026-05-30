@@ -1,0 +1,7 @@
+﻿review_id,text,category,sentiment,word_count,source
+R001,The class was clear and useful,Teaching,Positive,7,Survey
+R002,Need more lab time,Lab,Neutral,4,Survey
+R003,The examples were confusing,Content,Negative,5,Form
+R004,Good explanation and practice,Teaching,Positive,4,Survey
+R005,Slides need more detail,Material,Neutral,5,Form
+

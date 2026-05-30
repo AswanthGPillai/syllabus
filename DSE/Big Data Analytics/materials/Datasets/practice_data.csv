@@ -1,0 +1,7 @@
+﻿record_id,region,category,event_count,data_size_mb,processing_time_min
+B001,South,Retail,1200,450,12
+B002,West,Finance,980,380,10
+B003,North,Healthcare,1500,620,18
+B004,East,Education,760,210,7
+B005,South,Telecom,2100,780,25
+

@@ -1,0 +1,7 @@
+﻿image_id,class_name,width,height,brightness_score,is_augmented
+IMG001,leaf,224,224,0.72,No
+IMG002,leaf,224,224,0.61,Yes
+IMG003,flower,224,224,0.83,No
+IMG004,fruit,224,224,0.55,No
+IMG005,flower,224,224,0.78,Yes
+

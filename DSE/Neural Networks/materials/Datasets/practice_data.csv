@@ -1,0 +1,7 @@
+﻿sample_id,feature_1,feature_2,feature_3,label,prediction_score
+N001,0.2,0.7,0.5,Class A,0.81
+N002,0.8,0.1,0.3,Class B,0.74
+N003,0.4,0.6,0.9,Class A,0.88
+N004,0.9,0.3,0.2,Class B,0.69
+N005,0.1,0.8,0.7,Class A,0.91
+

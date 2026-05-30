@@ -1,0 +1,7 @@
+﻿customer_id,tenure_months,monthly_spend,support_tickets,late_payments,churned
+P001,18,1200,1,0,No
+P002,4,650,5,2,Yes
+P003,24,2100,0,0,No
+P004,7,800,3,1,Yes
+P005,15,1400,1,0,No
+

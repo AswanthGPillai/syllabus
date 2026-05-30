@@ -1,0 +1,7 @@
+﻿course_id,course_name,trainer,duration_hours,status,enrolled_students
+C001,React,Anu,30,Active,24
+C002,Node.js,Rahul,30,Active,20
+C003,Django,Meera,30,Planned,18
+C004,Flutter,Kiran,30,Active,22
+C005,Flask,Diya,30,Completed,16
+

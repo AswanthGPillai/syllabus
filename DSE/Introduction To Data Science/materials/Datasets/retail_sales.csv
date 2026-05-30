@@ -1,0 +1,17 @@
+order_id,date,product,category,quantity,unit_price,customer_city
+R001,2026-01-05,Notebook,Stationery,12,45,Kochi
+R002,2026-01-08,Pen Pack,Stationery,20,30,Chennai
+R003,2026-01-15,USB Cable,Electronics,8,150,Bengaluru
+R004,2026-02-02,Water Bottle,Accessories,10,220,Kochi
+R005,2026-02-10,Keyboard,Electronics,4,750,Chennai
+R006,2026-02-18,Notebook,Stationery,18,45,Bengaluru
+R007,2026-03-01,Mouse,Electronics,7,450,Kochi
+R008,2026-03-09,Pen Pack,Stationery,16,30,Chennai
+R009,2026-03-22,Backpack,Accessories,3,1200,Bengaluru
+R010,2026-04-04,USB Cable,Electronics,12,150,Kochi
+R011,2026-04-13,Keyboard,Electronics,5,750,Bengaluru
+R012,2026-04-21,Water Bottle,Accessories,9,220,Chennai
+R013,2026-05-03,Notebook,Stationery,22,45,Kochi
+R014,2026-05-11,Mouse,Electronics,6,450,Chennai
+R015,2026-05-19,Backpack,Accessories,4,1200,Bengaluru
+
